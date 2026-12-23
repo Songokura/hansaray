@@ -1,4 +1,12 @@
 window.SITE_EN = {
+  "promo.ny.k": "December 31 · Saksaul restaurant",
+  "promo.ny.h": "New Year's Eve",
+  "promo.ny.l": "Deposit per person 40,000&nbsp;₸",
+  "promo.ny.b": "Book a table",
+  "promo.sale.k": "Khan Saray banquet hall",
+  "promo.sale.h": "Up to 30% off in January and February",
+  "promo.sale.l": "Weddings, anniversaries, bride farewell parties, corporate events and other celebrations",
+  "promo.sale.b": "Book a date",
   "ui.skip": "Skip to content",
   "nav.hall": "Hall",
   "nav.menu": "Menu and prices",

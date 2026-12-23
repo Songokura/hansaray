@@ -858,9 +858,16 @@
     platesInit();
     lamps();
     reveals();
-    heroIntro();
+    var promo = $('.bnr');
+    /* над героем стоят баннеры акций: свет включается, когда до сцены долистали */
+    if (!promo) heroIntro();
     if (RM) lightOn();
-    else setTimeout(lightOn, 3400);
+    else if (promo && 'IntersectionObserver' in window) {
+      var hio = new IntersectionObserver(function (en) {
+        if (en[0].isIntersecting) { hio.disconnect(); setTimeout(lightOn, 700); }
+      }, { threshold: .45 });
+      hio.observe(pin);
+    } else setTimeout(lightOn, 3400);
     var q = (location.search.match(/[?&]lang=(ru|kk|en)/) || [])[1];
     var saved = null; try { saved = localStorage.getItem('hs-lang'); } catch (e) {}
     var l = q || saved;
